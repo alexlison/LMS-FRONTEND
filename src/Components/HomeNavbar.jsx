@@ -13,7 +13,7 @@ const HomeNavbar = () => {
 
   <nav className="navbar navbar-expand-lg navbar-dark bg-dark p-3">
   <div className="container-fluid">
-    <Link className="navbar-brand text-gray fw-bold bg-secondary p-1 px-4 rounded fs-6" to="/home">FISAT-LMS</Link>
+    <Link className="navbar-brand text-dark  opacity-75 fw-bold bg-light p-1 px-4 rounded fs-6 border border-2 border-warning" to="/home">FISAT-LMS</Link>
     <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
       <span className="navbar-toggler-icon"></span>
     </button>
@@ -26,7 +26,7 @@ const HomeNavbar = () => {
           <Link className="nav-link text-light" to="/books">Books</Link>
         </li>
         <li className="nav- pe-3">
-          <Link className="nav-link text-light" to="#">My Books</Link>
+          <Link className="nav-link text-light" to="/myBooks">Assigned Books</Link>
         </li>
      
       </ul>

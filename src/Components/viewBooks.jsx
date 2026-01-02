@@ -1,11 +1,12 @@
 import React, { useEffect, useState } from "react";
 import Navbar from "./Navbar";
 import Sidebar from "./Sidebar";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
 
 const ViewBooks = () => {
 
+    const navigate = useNavigate()
     const [token] = useState(sessionStorage.getItem('token'))
 
     const [output,changeOutput] = useState([])
@@ -20,7 +21,7 @@ const ViewBooks = () => {
 
                 }else if(response.data.Status === 'Error')
                 {
-                      alert('Error Fetching Students Data')
+                      alert('Error Fetching Books Data')
 
                 }else if(response.data.Status === 'Unauthorized'){
 
@@ -43,6 +44,7 @@ const ViewBooks = () => {
         if(!token)
         {
             alert("Please login again");
+            navigate("/")
             return;
         }
     fetchData() },[]);

@@ -12,6 +12,14 @@ import Home from './Components/Home';
 import ViewBooks from './Components/viewBooks';
 import AddBook from './Components/AddBook';
 import AssignBooks from './Components/AssignBooks';
+import BookAssign from './Components/BookAssign';
+import ViewAllBooks from './Components/ViewAllBooks';
+import MyBooks from './Components/MyBooks';
+import AddTeacher from './Components/AddTeacher';
+import TeacherNavbar from './Components/TeacherNavbar';
+import TeacherSidebar from './Components/TeacherSidebar';
+import TeacherDashboard from './Components/TeacherDashboard';
+import BorrowBook from './Components/BorrowBook';
 
 function App() {
   return (
@@ -28,6 +36,14 @@ function App() {
      <Route path='/viewStudents' element={<ViewStudents />} />  
      <Route path='/viewBooks' element={<ViewBooks />} />  
      <Route path='/assignBooks' element={<AssignBooks />} />  
+     <Route path='/bookAssign/:bookId' element={<BookAssign />} />  
+     <Route path='/books' element={<ViewAllBooks />} />  
+     <Route path='/myBooks' element={<MyBooks />} />  
+     <Route path='/addTeacher' element={<AddTeacher />} />  
+     <Route path='/teacherNavbar' element={<TeacherNavbar />} />  
+     <Route path='/teacherSidebar' element={<TeacherSidebar />} />  
+     <Route path='/teacherHome' element={<TeacherDashboard />} />  
+     <Route path='/borrowBooks' element={<BorrowBook />} />  
      
     </Routes>
       

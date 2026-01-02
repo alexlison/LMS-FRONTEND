@@ -15,6 +15,9 @@ const Sidebar = () => {
         <Link to="/viewBooks" className="list-group-item list-group-item-action list-group-item-info">
           Books
         </Link>
+        <Link to="/addTeacher" className="list-group-item list-group-item-action list-group-item-info">
+          Teacher
+        </Link>
         <Link to="/assignBooks" className="list-group-item list-group-item-action list-group-item-warning">
           Assign Books
         </Link>

@@ -25,6 +25,8 @@ const SignUp = () => {
     }
 
     const readValues = () => {
+
+        console.log(input)
        
         if(input.name.trim() === '' ||input.rollNo.trim() === '' || input.email.trim() === '' ||
          input.course.trim() === '' ||input.department.trim() === '' ||

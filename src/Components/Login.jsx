@@ -40,11 +40,14 @@ const Login = () => {
                 } else if (response.data.Status === 'Success') {
 
                     sessionStorage.setItem('token', response.data.token)
+                    sessionStorage.setItem('userId',response.data.userId)
 
                     if (response.data.role === "admin") {
                         navigate("/adminHome");
-                    } else {
-                        navigate("/home");
+                    } else if (response.data.role === "teacher") {
+                        navigate("/teacherHome");
+                    }else{
+                        navigate("/home")
                     }
 
 

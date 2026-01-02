@@ -1,11 +1,12 @@
 import React, { useEffect, useState } from "react";
 import Navbar from "./Navbar";
 import Sidebar from "./Sidebar";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
 
 const ViewStudents = () => {
 
+    const navigate = useNavigate()
    const [token] = useState(sessionStorage.getItem("token"));
 
    console.log('token-->',token)
@@ -41,6 +42,7 @@ const ViewStudents = () => {
     if(!token)
     {
         alert("Please login again");
+        navigate("/")
         return;
     }
      fetchData() },[])
